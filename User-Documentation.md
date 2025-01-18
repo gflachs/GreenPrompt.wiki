@@ -61,3 +61,39 @@ This section will guide you through using the GreenPrompt_LLM_Wrapper to interac
 
 ### Contributing
 [Provide guidelines for contributing to the project]
+
+### SCI-Score
+The **Sustainability and Carbon Impact Score** is a metric used to evaluate the environmental impact of AI-generated responses by measuring energy consumption and carbon emissions. In our project, it plays an important role in promoting sustainable AI practices by providing users with insights into the ecological cost of their interactions with the model. This transparency not only raises awareness about the environmental impact of AI but also encourages optimization and responsible usage. By integrating the SCI-Score, our project aligns with global sustainability goals and demonstrates a commitment to greener and more efficient AI solutions.
+Initially, we planned to use the **Green Metrics Tool** to calculate the SCI-Score for our project. This tool provides pre-built integrations for measuring energy consumption and emissions, simplifying the process. However, due to technical constraints, we opted for a more direct calculation approach, leveraging the SCI equation and custom tools.
+#### How is an SCI score calculated?
+The SCI score is a rate of carbon emissions, not a total. The equation is a simple and elegant solution to the extremely complex problem behind it:
+
+_SCI = ((E * I) + M) per R_
+
+-   E = Energy consumed by software in kWh
+    
+-   I = Carbon emitted per kWh of energy, gCO2/kWh
+    
+-   M = Carbon emitted through the hardware that the software is running on
+    
+-   R = Functional Unit; this is how software scales, for example per user or per device
+    
+
+The “per R” is the secret sauce to the SCI. It is what makes the SCI into a tool that works for every software domain, every use case, and every person.
+#### **Steps:**
+
+1.  **Measure Energy Consumption (E):**
+    
+    -   Track how much energy the software consumes during execution.
+2.  **Get the Carbon Intensity (I):**
+    
+    -   Look up the carbon emissions per kWh of energy in the region where the software runs.
+3.  **Estimate Hardware Emissions (M):**
+    
+    -   Calculate the emissions produced by the hardware used to run the software.
+4.  **Define the Functional Unit (R):**
+    
+    -   Decide the scaling unit.
+5.  **Apply the Formula:**
+    
+    -   Plug the values into the formula to calculate the SCI-Score.
