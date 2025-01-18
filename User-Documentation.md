@@ -1,7 +1,7 @@
 ## GreenPrompt Project Overview
 
 ### Introduction
-The GreenPrompt project is a collection of tools and services designed to [briefly describe the overall goal of the project]. It consists of three main components:
+The GreenPrompt project is a collection of tools and services designed to [tbd]. It consists of three main components:
 
 * **GreenPrompt_LLM_Wrapper:** This component manages interactions with large language models (LLMs). It handles downloading LLMs from Hugging Face, deploying them, and facilitating communication by sending prompts and receiving responses. The wrapper also includes functionality for measuring the SCI Score of the LLM, which can help assess the model's performance. You can find more details about the component here: [GreenPrompt_LLM_Wrapper](https://github.com/gflachs/GreenPrompt_LLM_Wrapper)
 * **GreenPrompt_LLM_Registry:** This component acts as a central registry for large language models within the GreenPrompt project. It manages the lifecycle of LLM Wrappers and provides information about available LLMs to other parts of the system. You can find more details about the component here: [GreenPrompt_LLM_Registry](https://github.com/gflachs/GreenPrompt_LLM_Registry)
