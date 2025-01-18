@@ -1,5 +1,10 @@
 ## GreenPrompt Project Overview
 
+## Table of Content
+1. [Introduction](#introduction)
+2. [Getting Started](#getting-started)
+3. [Contribution](#contribution)
+
 ### Introduction
 The GreenPrompt project is a collection of tools and services designed to [briefly describe the overall goal of the project]. It consists of three main components:
 
