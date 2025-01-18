@@ -44,7 +44,7 @@ This section will guide you through using the GreenPrompt_LLM_Wrapper to interac
 
 1. Find the Example Script:
    - Head over to the project's [tests](https://github.com/gflachs/GreenPrompt_LLM_Wrapper/tree/main/src/tests) directory.
-   - Locate a file named [wrapper_user_test.py](https://github.com/gflachs/GreenPrompt_LLM_Wrapper/blob/main/src/tests/wrapper_user_test.py). This script contains some sample questions you can use or replace with your own.
+   - Locate a file named [wrapper_user_test.py](https://github.com/gflachs/GreenPrompt_LLM_Wrapper/blob/main/src/tests/wrapper_user_test.py).
 2. Choose Your LLM Model:
     - tbd
 3. Provide Questions in JSON Format:
