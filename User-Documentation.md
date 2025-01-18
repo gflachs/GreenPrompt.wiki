@@ -43,7 +43,7 @@ The GreenPrompt project is a collection of tools and services designed to [tbd].
 This section will guide you through using the GreenPrompt_LLM_Wrapper to interact with a large language model. Here's a step-by-step breakdown:
 
 1. Find the Example Script:
-   - Head over to the project's tests directory.
+   - Head over to the project's [tests](https://github.com/gflachs/GreenPrompt_LLM_Wrapper/tree/main/src/tests) directory.
    - Locate a file named [wrapper_user_test.py](https://github.com/gflachs/GreenPrompt_LLM_Wrapper/blob/main/src/tests/wrapper_user_test.py). This script contains some sample questions you can use or replace with your own.
 2. Choose Your LLM Model:
     - tbd
