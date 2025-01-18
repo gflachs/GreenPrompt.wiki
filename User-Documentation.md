@@ -64,6 +64,7 @@ This section will guide you through using the GreenPrompt_LLM_Wrapper to interac
 
 ### SCI-Score
 The **Sustainability and Carbon Impact Score** is a metric used to evaluate the environmental impact of AI-generated responses by measuring energy consumption and carbon emissions. In our project, it plays an important role in promoting sustainable AI practices by providing users with insights into the ecological cost of their interactions with the model. This transparency not only raises awareness about the environmental impact of AI but also encourages optimization and responsible usage. By integrating the SCI-Score, our project aligns with global sustainability goals and demonstrates a commitment to greener and more efficient AI solutions.
+
 Initially, we planned to use the **Green Metrics Tool** to calculate the SCI-Score for our project. This tool provides pre-built integrations for measuring energy consumption and emissions, simplifying the process. However, due to technical constraints, we opted for a more direct calculation approach, leveraging the SCI equation and custom tools.
 #### How is an SCI score calculated?
 The SCI score is a rate of carbon emissions, not a total. The equation is a simple and elegant solution to the extremely complex problem behind it:
