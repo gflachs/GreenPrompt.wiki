@@ -13,8 +13,8 @@ The GreenPrompt project is a collection of tools and services designed to [tbd].
 
 ### Getting Started
 **Installation:**
-1. git clone
-2. requirements.txt
+1. `git clone xyz`
+2. `pip install -r requirements.txt`
 
 **Configuration:**
 1. Search for a model on [Hugging Face](https://huggingface.co/models) you want to use. For example the  [TinyLlama/TinyLlama-1.1B-Chat-v1.0](https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0) model
